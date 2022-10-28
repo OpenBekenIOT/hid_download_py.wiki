@@ -36,3 +36,6 @@ CRC check failed
 ```
 
 Apparently, for N, CRC error is normal.  In my case, I did not  need to reduce baud rate.
+
+The bin file was written. (if not, make sure you have updated from the latest!!!)
+
