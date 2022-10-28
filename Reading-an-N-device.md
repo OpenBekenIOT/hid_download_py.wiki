@@ -1,5 +1,9 @@
 # A report on experience reading an N device
 
+First, I took a boot log fro TX2/RX2.
+
+Then, reading the firmware:
+
 Hardware setup:
 
 FT232 adaptor connected to Tx1/Rx1.
